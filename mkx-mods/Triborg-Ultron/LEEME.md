@@ -23,6 +23,7 @@ La opción `2` devuelve el original, que queda guardado en `MK10\_Respaldo_mod_T
 
 ## Qué conviene saber
 
+- [Triborg-4-Skins](../Triborg-4-Skins/LEEME.md) ya incluye a Ultron junto a otras tres skins; solo puede haber uno de los dos puesto.
 - Con la paleta del jugador 2, Ultron sale en un tono azul violeta.
 - Las otras variantes pierden algo de detalle y la goma negra puede verse un poco más brillante.
 - Los desmembramientos y las piezas del teletransporte siguen siendo de Triborg; las de la cabeza pueden verse mal
@@ -33,4 +34,4 @@ La opción `2` devuelve el original, que queda guardado en `MK10\_Respaldo_mod_T
 
 | Instalador | SHA-256 |
 |---|---|
-| `Instalar Triborg Ultron.exe` | `8ff4ba9fcd2391d33939ff70b91d2bdb929b4bb3b39ee1e2635ae6990772ab30` |
+| `Instalar Triborg Ultron.exe` | `70739a6174c04dc88773998ec8f118daebae218563e11b7b58cdbf573b4f5839` |
