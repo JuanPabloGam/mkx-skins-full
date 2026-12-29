@@ -36,4 +36,4 @@ La opción `3` devuelve el original, que queda guardado en `MK10\_Respaldo_mod_K
 
 | Instalador | SHA-256 |
 |---|---|
-| `Instalar Kitana MK9.exe` | `1feb7eb2d70ea6ef59c9d229b1b6d77de6a8cc204c7b799bd1a81bb425911d15` |
+| `Instalar Kitana MK9.exe` | `a83da0ecbb136aa10711911940472b8ec4efcfee7b752400801ef769d9a3b24c` |
